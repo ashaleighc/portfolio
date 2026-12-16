@@ -1,0 +1,186 @@
+<!DOCTYPE HTML>
+<!--
+	Phantom by HTML5 UP
+	html5up.net | @ajlkn
+	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
+-->
+<html>
+	<head>
+		<title>about me!</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<link rel="stylesheet" href="assets/css/main.css" />
+		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
+	</head>
+	<body class="is-preload">
+		<!-- Wrapper -->
+			<div id="wrapper">
+
+				<!-- Header -->
+					<header id="header">
+						<div class="inner">
+
+							<!-- Logo -->
+								<a href="index.html" class="logo">
+									<span><t1>ashleychin</t1></span>
+								</a>
+
+							<!-- Nav -->
+								<nav>
+									<ul>
+										<li><a href="#menu">menu</a></li>
+									</ul>
+								</nav>
+
+						</div>
+					</header>
+
+				<!-- Menu -->
+					<nav id="menu">
+						<h2>menu</h2>
+						<ul>
+							<li><a href="index.html">home</a></li>
+							<li><a href="aboutme.html">about me</a></li>
+							<li><a href="resume.html">resume</a></li>
+							<li><a href="#footer">contact</a></li>
+							<li><a href="elements.html">Elements</a></li>
+						</ul>
+					</nav>
+
+				<!-- Feature layout: large image + text, three small images below -->
+<div class="feature">
+  <div class="feature-top">
+    <figure class="feature-main">
+      <img src="images/headshot.jpg" alt="Describe the main image">
+    </figure>
+    <div class="feature-text">
+      
+      <p>Hey! My name is Ashley Chin, a junior at UC Irvine studying Mechanical Engineering. I’m passionate about intentional design, medical and assistive devices, and robotics.</p>
+      <p>Besides all the things you can see in the rest of my portfolio, on campus I am involved in CATT, the Chinese Association Tricking team as Finance Chair, where I get to attempt to flip and maybe not fall on my head.  Some of the other ways I spend my free time are rock climbing, backpacking, reading, and most recently, knitting! <p>
+
+    </div>
+  </div>
+
+  <div class="feature-thumbs">
+    <figure>
+      <div class="feature-thumb-image">
+        <img src="images/jtreestar.JPG" alt="i'm doing a star jump in front of mega rock formation!">
+      </div>
+      <figcaption>my most recent camping/climbing trip in joshua tree!</figcaption>
+    </figure>
+    <figure>
+      <div class="feature-thumb-image">
+        <img src="images/landingonhead.jpg" alt="i'm flailing through the air about to land on my head">
+      </div>
+      <figcaption>me trying (and failing) a backflip!</figcaption>
+    </figure>
+    <figure>
+      <div class="feature-thumb-image">
+        <img src="images/timbertopwalk.JPG" alt="i'm backpacking in big sur!">
+      </div>
+      <figcaption>me in big sur (rip timbertop)</figcaption>
+    </figure>
+  </div>
+</div>
+
+<style>
+  .feature { margin: 2em 0; }
+
+  /* Top row: large image left, text right */
+  .feature-top {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 2em;
+    align-items: start;
+  }
+  .feature-main { margin: 0; }
+  .feature-main img {
+    width: 100%;
+    height: auto;
+    max-height: 26rem;
+    display: block;
+    object-fit: cover;
+    border-left: solid 4px #c9c9c9;
+    border-radius: 4px;
+  }
+  .feature-text h2 { margin-top: 0; }
+
+  /* Bottom row: three small images */
+  .feature-thumbs {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1em;
+    margin-top: 2em;
+    align-items: start;
+  }
+  .feature-thumbs figure { margin: 0; }
+  .feature-thumb-image {
+    aspect-ratio: 4 / 3;
+    overflow: hidden;
+    border-left: solid 4px #c9c9c9;
+    border-radius: 4px;
+  }
+  .feature-thumb-image img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+  }
+  .feature-thumbs figcaption {
+    margin-top: .5em;
+    font-size: .85em;
+    text-align: center;
+  }
+
+  /* Phones: stack everything */
+  @media (max-width: 736px) {
+    .feature-top { grid-template-columns: 1fr; }
+    .feature-thumbs { grid-template-columns: 1fr; }
+  }
+</style>
+
+					<!-- Footer -->
+					<footer id="footer">
+						<div class="inner">
+							<section>
+								<h2>get in touch!</h2>
+								<form method="post" action="#">
+									<div class="fields">
+										<div class="field half">
+											<input type="text" name="name" id="name" placeholder="name" />
+										</div>
+										<div class="field half">
+											<input type="email" name="email" id="email" placeholder="email" />
+										</div>
+										<div class="field">
+											<textarea name="message" id="message" placeholder="message"></textarea>
+										</div>
+									</div>
+									<ul class="actions">
+										<li><input type="submit" value="send" class="primary" /></li>
+									</ul>
+								</form>
+							</section>
+							<section>
+								<h2>follow?</h2>
+								<ul class="icons">
+									<li><a href="#" class="icon solid style2 fa-phone"><span class="label">phone</span></a></li>
+									<li><a href="#" class="icon solid style2 fa-envelope"><span class="label">email</span></a></li>
+								</ul>
+							</section>
+							<ul class="copyright">
+								<li>&copy; ashley chin. all rights reserved</li><li>design: <a href="http://html5up.net">html5 up</a></li>
+							</ul>
+						</div>
+					</footer>
+			</div>
+
+		<!-- Scripts -->
+			<script src="assets/js/jquery.min.js"></script>
+			<script src="assets/js/browser.min.js"></script>
+			<script src="assets/js/breakpoints.min.js"></script>
+			<script src="assets/js/util.js"></script>
+			<script src="assets/js/main.js"></script>
+
+	</body>
+</html>
